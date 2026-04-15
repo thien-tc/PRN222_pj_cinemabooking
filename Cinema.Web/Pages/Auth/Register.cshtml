@@ -1,0 +1,665 @@
+﻿@page
+@model Cinema.Web.Pages.Auth.RegisterModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Đăng Ký";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký - CineVerse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/cinema.css" asp-append-version="true" />
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0b0b0b 60%, #0a1a0a);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .auth-nav {
+            background: rgba(11,11,11,0.97);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 14px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .auth-brand {
+            font-weight: 900;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+            .auth-brand span {
+                color: #e50914;
+            }
+
+        .auth-nav-links a {
+            color: #b3b3b3;
+            font-size: 0.85rem;
+            text-decoration: none;
+            margin-left: 24px;
+            transition: color 0.2s;
+        }
+
+            .auth-nav-links a:hover {
+                color: #fff;
+            }
+
+        .auth-body {
+            flex: 1;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 36px 20px 60px;
+        }
+
+        .auth-wrap {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        /* Step Indicator */
+        .step-indicator {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+
+        .step-node {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            border: 2px solid rgba(255,255,255,0.15);
+            background: #1a1a1a;
+            color: #b3b3b3;
+            transition: all 0.3s;
+        }
+
+            .step-node.active, .step-node.done {
+                background: #e50914;
+                border-color: #e50914;
+                color: #fff;
+            }
+
+        .step-line {
+            width: 64px;
+            height: 2px;
+            background: rgba(255,255,255,0.1);
+            transition: background 0.3s;
+        }
+
+            .step-line.done {
+                background: #e50914;
+            }
+
+        .step-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 28px;
+        }
+
+            .step-labels span {
+                flex: 1;
+                font-size: 0.7rem;
+                font-weight: 700;
+                text-align: center;
+                color: #b3b3b3;
+                transition: color 0.3s;
+            }
+
+                .step-labels span.active {
+                    color: #e50914;
+                }
+
+        /* Card */
+        .auth-card {
+            background: #111;
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 36px 36px;
+        }
+
+            .auth-card h2 {
+                font-size: 1.2rem;
+                font-weight: 900;
+                margin-bottom: 4px;
+            }
+
+            .auth-card .auth-subtitle {
+                color: #b3b3b3;
+                font-size: 0.8rem;
+                margin-bottom: 24px;
+            }
+
+        .auth-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #b3b3b3;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .auth-input {
+            width: 100%;
+            background: #1a1a1a;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 12px 16px;
+            color: #fff;
+            font-size: 0.85rem;
+            font-family: 'Montserrat', sans-serif;
+            transition: border-color 0.2s;
+            outline: none;
+        }
+
+            .auth-input:focus {
+                border-color: #e50914;
+            }
+
+            .auth-input::placeholder {
+                color: rgba(255,255,255,0.25);
+            }
+
+        .pass-wrapper {
+            position: relative;
+        }
+
+            .pass-wrapper .auth-input {
+                padding-right: 44px;
+            }
+
+        .pass-toggle {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #b3b3b3;
+            background: none;
+            border: none;
+            font-size: 1rem;
+        }
+
+            .pass-toggle:hover {
+                color: #fff;
+            }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .field-validation-error {
+            color: #e50914;
+            font-size: 0.72rem;
+            margin-top: 4px;
+            display: block;
+        }
+
+        .validation-summary-errors ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px;
+        }
+
+        .validation-summary-errors li {
+            color: #e50914;
+            font-size: 0.8rem;
+            background: rgba(229,9,20,0.08);
+            border: 1px solid rgba(229,9,20,0.2);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+        }
+
+        /* Password strength */
+        .pass-strength {
+            margin-top: 10px;
+        }
+
+        .pass-strength-label {
+            font-size: 0.7rem;
+            color: #b3b3b3;
+            margin-bottom: 6px;
+        }
+
+        .pass-strength-bars {
+            display: flex;
+            gap: 4px;
+        }
+
+        .pass-strength-bar {
+            flex: 1;
+            height: 4px;
+            border-radius: 2px;
+            background: rgba(255,255,255,0.1);
+            transition: background 0.3s;
+        }
+
+        /* Review box */
+        .review-box {
+            background: #1a1a1a;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+        }
+
+        .review-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+            .review-row:last-child {
+                margin-bottom: 0;
+            }
+
+            .review-row .label {
+                font-size: 0.75rem;
+                color: #b3b3b3;
+            }
+
+            .review-row .value {
+                font-size: 0.8rem;
+                font-weight: 700;
+                color: #fff;
+            }
+
+        /* Buttons */
+        .btn-auth-primary {
+            background: #e50914;
+            color: #fff;
+            border: none;
+            padding: 13px 20px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            transition: background 0.2s;
+            width: 100%;
+        }
+
+            .btn-auth-primary:hover {
+                background: #c40812;
+            }
+
+        .btn-auth-secondary {
+            background: transparent;
+            color: #b3b3b3;
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 13px 20px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.2s;
+        }
+
+            .btn-auth-secondary:hover {
+                border-color: rgba(255,255,255,0.3);
+                color: #fff;
+            }
+
+        .btn-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+            .btn-row .btn-auth-primary {
+                flex: 2;
+            }
+
+            .btn-row .btn-auth-secondary {
+                flex: 1;
+            }
+
+        /* Step panels */
+        .step-panel {
+            display: none;
+        }
+
+            .step-panel.active {
+                display: block;
+            }
+
+        .auth-footer-text {
+            text-align: center;
+            color: #b3b3b3;
+            font-size: 0.78rem;
+            margin-top: 16px;
+            margin-bottom: 0;
+        }
+
+            .auth-footer-text a {
+                color: #e50914;
+                font-weight: 700;
+                text-decoration: none;
+            }
+    </style>
+</head>
+<body>
+    <div class="auth-page">
+
+        <!-- NAV -->
+        <nav class="auth-nav">
+            <a href="/" class="auth-brand">CINE<span>VERSE</span></a>
+            <div class="auth-nav-links">
+                <a asp-page="/Index">Trang chủ</a>
+                <a asp-page="/Movies/Index">Phim</a>
+            </div>
+        </nav>
+
+        <!-- BODY -->
+        <div class="auth-body">
+            <div class="auth-wrap">
+
+                <!-- Step Indicator -->
+                <div class="step-indicator">
+                    <div class="step-node active" id="node1">1</div>
+                    <div class="step-line" id="line1"></div>
+                    <div class="step-node" id="node2">2</div>
+                    <div class="step-line" id="line2"></div>
+                    <div class="step-node" id="node3">3</div>
+                    <div class="step-line" id="line3"></div>
+                    <div class="step-node" id="node4">4</div>
+                </div>
+                <div class="step-labels">
+                    <span class="active" id="lbl1">Thông tin cá nhân</span>
+                    <span id="lbl2">OTP</span>
+                    <span id="lbl3">Bảo mật</span>
+                    <span id="lbl4">Xác nhận</span>
+                </div>
+
+                <!-- Card -->
+                <div class="auth-card">
+                    <div asp-validation-summary="ModelOnly" class="validation-summary-errors"></div>
+
+                    <form method="post" id="registerForm">
+                        @Html.AntiForgeryToken()
+
+                        <!-- STEP 1: Personal Info -->
+                        <div class="step-panel active" id="step1">
+                            <h2>TẠO TÀI KHOẢN</h2>
+                            <p class="auth-subtitle">Nhập thông tin cá nhân của bạn</p>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-6">
+                                    <label class="auth-label">Họ</label>
+                                    <input asp-for="LastName" class="auth-input" placeholder="Nguyễn" />
+                                    <span asp-validation-for="LastName" class="field-validation-error"></span>
+                                </div>
+                                <div class="col-6">
+                                    <label class="auth-label">Tên</label>
+                                    <input asp-for="FirstName" class="auth-input" placeholder="Văn A" />
+                                    <span asp-validation-for="FirstName" class="field-validation-error"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="auth-label">Email</label>
+                                <input asp-for="Email" class="auth-input" type="email" placeholder="example@email.com" autocomplete="email" />
+                                <span asp-validation-for="Email" class="field-validation-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="auth-label">Số điện thoại</label>
+                                <input asp-for="Phone" class="auth-input" type="tel" placeholder="0912 345 678" />
+                                <span asp-validation-for="Phone" class="field-validation-error"></span>
+                            </div>
+
+                            <div class="btn-row" style="margin-top:24px">
+                                <button type="button" class="btn-auth-primary" onclick="goStep(2)">Tiếp theo →</button>
+                            </div>
+
+                            <p class="auth-footer-text">
+                                Đã có tài khoản? <a asp-page="/Auth/Login">Đăng nhập</a>
+                            </p>
+                        </div>
+
+                        <!-- STEP 2: OTP-->
+                        <div class="step-panel" id="step2">
+                            <h2>XÁC THỰC EMAIL</h2>
+                            <p class="auth-subtitle">Nhập mã 6 số đã được gửi đến email của bạn</p>
+                            <div class="form-group text-center">
+                                <label class="auth-label">Mã OTP</label>
+                                <input asp-for="OTPInput" id="OTPInput" class="auth-input text-center"
+                                       style="letter-spacing:10px; font-size:1.5rem" maxlength="6" placeholder="000000" />
+                            </div>
+                            <div class="btn-row">
+                                <button type="button" class="btn-auth-secondary" onclick="goStep(1)">← Quay lại</button>
+                                <button type="button" class="btn-auth-primary" onclick="goStep(3)">Tiếp theo →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3: Security -->
+                        <div class="step-panel" id="step3">
+                            <h2>TẠO TÀI KHOẢN</h2>
+                            <p class="auth-subtitle">Thiết lập mật khẩu bảo mật</p>
+
+                            <div class="form-group">
+                                <label class="auth-label">Mật khẩu</label>
+                                <div class="pass-wrapper">
+                                    <input asp-for="Password" id="PasswordInput" type="password" class="auth-input" placeholder="Tối thiểu 8 ký tự" autocomplete="new-password" oninput="checkStrength(this.value)" />
+                                    <button type="button" class="pass-toggle" onclick="togglePassword('PasswordInput', this)"><i class="fas fa-eye"></i></button>
+                                </div>
+                                <span asp-validation-for="Password" class="field-validation-error"></span>
+                                <div class="pass-strength mt-2">
+                                    <div class="pass-strength-label">Độ mạnh mật khẩu: <span id="strengthText" style="color:#e50914">Chưa nhập</span></div>
+                                    <div class="pass-strength-bars">
+                                        <div class="pass-strength-bar" id="bar1"></div>
+                                        <div class="pass-strength-bar" id="bar2"></div>
+                                        <div class="pass-strength-bar" id="bar3"></div>
+                                        <div class="pass-strength-bar" id="bar4"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="auth-label">Xác nhận mật khẩu</label>
+                                <div class="pass-wrapper">
+                                    <input asp-for="ConfirmPassword" id="ConfirmInput" type="password" class="auth-input" placeholder="Nhập lại mật khẩu" autocomplete="new-password" />
+                                    <button type="button" class="pass-toggle" onclick="togglePassword('ConfirmInput', this)"><i class="fas fa-eye"></i></button>
+                                </div>
+                                <span asp-validation-for="ConfirmPassword" class="field-validation-error"></span>
+                            </div>
+
+                            <div class="btn-row">
+                                <button type="button" class="btn-auth-secondary" onclick="goStep(2)">← Quay lại</button>
+                                <button type="button" class="btn-auth-primary" onclick="goStep(4)">Tiếp theo →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3: Confirm -->
+                        <div class="step-panel" id="step4">
+                            <h2>TẠO TÀI KHOẢN</h2>
+                            <p class="auth-subtitle">Xác nhận thông tin trước khi tạo</p>
+
+                            <div class="review-box">
+                                <div class="review-row">
+                                    <span class="label">Họ tên</span>
+                                    <span class="value" id="rev-name">—</span>
+                                </div>
+                                <div class="review-row">
+                                    <span class="label">Email</span>
+                                    <span class="value" id="rev-email">—</span>
+                                </div>
+                                <div class="review-row">
+                                    <span class="label">Số điện thoại</span>
+                                    <span class="value" id="rev-phone">—</span>
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-0" style="padding-left:0; display:flex; gap:10px; align-items:flex-start">
+                                <input type="checkbox" id="agreeCheck" class="form-check-input mt-1" style="flex-shrink:0; accent-color:#e50914;" />
+                                <label for="agreeCheck" class="auth-label" style="text-transform:none; font-size:0.78rem; line-height:1.6; cursor:pointer;">
+                                    Tôi đồng ý với
+                                    <a href="#" style="color:#e50914;">Điều khoản dịch vụ</a> và
+                                    <a href="#" style="color:#e50914;">Chính sách bảo mật</a> của CineVerse
+                                </label>
+                            </div>
+
+                            <div class="btn-row">
+                                <button type="button" class="btn-auth-secondary" onclick="goStep(3)">← Quay lại</button>
+                                <button type="submit" class="btn-auth-primary" id="submitBtn">
+                                    <i class="fas fa-film me-1"></i> TẠO TÀI KHOẢN
+                                </button>
+                            </div>
+                        </div>
+
+                    </form>
+                </div><!-- /.auth-card -->
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const totalSteps = 4;
+        let currentStep = 1;
+
+        function goStep(n) {
+            if (n < 1 || n > totalSteps) return;
+            if(n === 2 && currentStep === 1){
+                sendOTP();
+            }
+            if (n === 2) {
+                const email = document.getElementById('Email').value;
+                const fn = document.getElementById('FirstName').value;
+                const ln = document.getElementById('LastName').value;
+
+                if (!email || !fn || !ln) {
+                    alert("Vui lòng nhập đầy đủ thông tin");
+                    return;
+                }
+            }
+            if (n === 3) {
+                const otp = document.getElementById('OTPInput').value;
+                if (otp.length !== 6) {
+                    alert("OTP phải đủ 6 số");
+                    return;
+                }
+            }
+
+            document.getElementById('step' + currentStep).classList.remove('active');
+            currentStep = n;
+            document.getElementById('step' + currentStep).classList.add('active');
+            updateIndicator();
+            if (n === 4) fillReview();
+        }
+
+        function sendOTP(){
+            const email = document.getElementById('Email').value;
+
+            if(!email){
+                alert("Vui lòng nhập email trước");
+                return;
+            }
+                fetch('?handler=SendOTP', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                        'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value
+                },
+                body: 'email=' + encodeURIComponent(email)
+                })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        alert("OTP đã được gửi đến email của bạn!");
+                    } else {
+                        alert("Lỗi gửi OTP: " + data.message);
+                    }
+                });
+        }
+
+        function updateIndicator() {
+            for (let i = 1; i <= totalSteps; i++) {
+                const node = document.getElementById('node' + i);
+                const lbl  = document.getElementById('lbl' + i);
+                if (!node || !lbl) continue;
+                node.classList.remove('active', 'done');
+                lbl.classList.remove('active');
+                if (i < currentStep)  { node.classList.add('done'); node.innerHTML = '✓'; }
+                else if (i === currentStep) { node.classList.add('active'); node.innerHTML = i; lbl.classList.add('active'); }
+                else { node.innerHTML = i; }
+            }
+            for (let i = 1; i < totalSteps; i++) {
+                const line = document.getElementById('line' + i);
+                if (line) line.classList.toggle('done', i < currentStep);
+            }
+        }
+
+        function fillReview() {
+            const fn = document.getElementById('FirstName').value.trim();
+            const ln = document.getElementById('LastName').value.trim();
+            document.getElementById('rev-name').textContent  = (ln + ' ' + fn).trim() || '—';
+            document.getElementById('rev-email').textContent = document.getElementById('Email').value.trim() || '—';
+            document.getElementById('rev-phone').textContent = document.getElementById('Phone').value.trim() || '—';
+        }
+
+        function togglePassword(inputId, btn) {
+            const input = document.getElementById(inputId);
+            const icon  = btn.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
+            }
+        }
+
+        function checkStrength(val) {
+            let score = 0;
+            if (val.length >= 8) score++;
+            if (/[A-Z]/.test(val)) score++;
+            if (/[0-9]/.test(val)) score++;
+            if (/[^A-Za-z0-9]/.test(val)) score++;
+
+            const colors = ['#e50914', '#e58a14', '#e5c014', '#22c55e'];
+            const labels = ['Rất yếu', 'Yếu', 'Trung bình', 'Mạnh'];
+            for (let i = 1; i <= 4; i++) {
+                const bar = document.getElementById('bar' + i);
+                bar.style.background = i <= score ? colors[score - 1] : 'rgba(255,255,255,0.1)';
+            }
+            const txt = document.getElementById('strengthText');
+            txt.textContent = val ? labels[score - 1] || 'Rất yếu' : 'Chưa nhập';
+            txt.style.color  = val ? colors[score - 1] || '#e50914' : '#b3b3b3';
+        }
+
+        // On form submit, check agreement
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            if (!document.getElementById('agreeCheck').checked) {
+                e.preventDefault();
+                alert('Vui lòng đồng ý với Điều khoản dịch vụ để tiếp tục.');
+            }
+        });
+    </script>
+</body>
+</html>
+

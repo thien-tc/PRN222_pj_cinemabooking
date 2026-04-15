@@ -1,0 +1,114 @@
+﻿@page "{id:int}"
+@model Cinema.Web.Pages.Movies.DetailModel
+@{
+    ViewData["Title"] = Model.ViewModel.Movie?.Title ?? "Chi tiết phim";
+}
+
+@if (Model.ViewModel.Movie == null)
+{
+    <div class="container py-5 text-center">
+        <h2 class="text-muted">Không tìm thấy phim.</h2>
+        <a asp-page="/Movies/Index" class="btn btn-accent mt-3">Quay lại</a>
+    </div>
+    return;
+}
+
+<!-- MOVIE DETAIL HERO -->
+<section class="movie-detail-hero" style="background-image: url('@Model.ViewModel.Movie.PosterUrl')">
+    <div class="movie-detail-overlay"></div>
+    <div class="container position-relative">
+        <div class="row align-items-end py-5">
+            <div class="col-md-3 text-center mb-4 mb-md-0">
+                @if (!string.IsNullOrEmpty(Model.ViewModel.Movie.PosterUrl))
+                {
+                    <img src="@Model.ViewModel.Movie.PosterUrl" alt="@Model.ViewModel.Movie.Title"
+                         class="movie-detail-poster rounded shadow" />
+                }
+            </div>
+            <div class="col-md-9 ps-md-4">
+                <div class="genre-tags mb-3">
+                    @foreach (var genre in Model.ViewModel.Movie.Genres)
+                    {
+                        <span class="genre-tag">@genre.ToUpper()</span>
+                    }
+                </div>
+                <h1 class="movie-detail-title">@Model.ViewModel.Movie.Title</h1>
+                <div class="movie-detail-meta d-flex flex-wrap gap-3 mb-3">
+                    <span><i class="fas fa-clock me-1 text-accent"></i> @Model.ViewModel.Movie.DurationDisplay</span>
+                    @if (Model.ViewModel.Movie.ReleaseDate.HasValue)
+                    {
+                        <span><i class="fas fa-calendar me-1 text-accent"></i> @Model.ViewModel.Movie.ReleaseDate.Value.ToString("dd/MM/yyyy")</span>
+                    }
+                    <span class="badge bg-accent">@Model.ViewModel.Movie.StatusDisplay</span>
+                </div>
+                @if (!string.IsNullOrEmpty(Model.ViewModel.Movie.Description))
+                {
+                    <p class="movie-detail-desc">@Model.ViewModel.Movie.Description</p>
+                }
+                <div class="mt-3 d-flex gap-3 flex-wrap">
+                    @if (Model.ViewModel.Movie.Status == 1)
+                    {
+                        <a asp-page="/Booking/SelectShowtime" asp-route-movieId="@Model.ViewModel.Movie.MovieId"
+                           class="btn btn-hero">
+                            <i class="fas fa-ticket-alt me-2"></i> ĐẶT VÉ NGAY
+                        </a>
+                    }
+                    @if (!string.IsNullOrEmpty(Model.ViewModel.Movie.TrailerUrl))
+                    {
+                        <a href="@Model.ViewModel.Movie.TrailerUrl" target="_blank" class="btn btn-outline-light">
+                            <i class="fas fa-play me-2"></i> XEM TRAILER
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SHOWTIMES SECTION -->
+@if (Model.ViewModel.Showtimes.Any())
+{
+    <section class="py-5">
+        <div class="container">
+            <h3 class="section-title mb-4">LỊCH CHIẾU</h3>
+
+            <!-- Date Picker -->
+            <div class="date-picker-strip mb-4">
+                @for (int i = 0; i < 7; i++)
+                {
+                    var date = DateTime.Today.AddDays(i);
+                    var isSelected = Model.ViewModel.SelectedDate.Date == date.Date;
+                    <a asp-page="/Movies/Detail"
+                       asp-route-id="@Model.ViewModel.Movie.MovieId"
+                       asp-route-date="@date.ToString("yyyy-MM-dd")"
+                       class="date-btn @(isSelected ? "active" : "")">
+                        <span class="date-day">@date.ToString("ddd")</span>
+                        <span class="date-num">@date.ToString("dd")</span>
+                        <span class="date-month">@date.ToString("MMM")</span>
+                    </a>
+                }
+            </div>
+
+            <div class="row g-3">
+                @foreach (var showtime in Model.ViewModel.Showtimes)
+                {
+                    <div class="col-md-6 col-lg-4">
+                        <div class="showtime-card">
+                            <div class="showtime-info">
+                                <div class="showtime-time">@showtime.StartTime?.ToString("HH:mm")</div>
+                                <div class="showtime-room">
+                                    <i class="fas fa-map-marker-alt me-1 text-accent"></i>
+                                    @showtime.RoomName
+                                </div>
+                                <div class="showtime-price text-accent">@showtime.PriceDisplay</div>
+                            </div>
+                            <a asp-page="/Booking/SelectSeat"
+                               asp-route-showtimeId="@showtime.ShowtimeId"
+                               class="btn btn-book">CHỌN GHẾ</a>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}

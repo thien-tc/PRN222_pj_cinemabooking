@@ -1,0 +1,164 @@
+﻿@page
+@model Cinema.Web.Pages.IndexModel
+@{
+    ViewData["Title"] = "Trang Chủ - CineVerse";
+}
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="container">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    ELEVATE YOUR<br />
+                    <span class="text-accent">CINEMATIC</span><br />
+                    EXPERIENCE
+                </h1>
+                <p class="hero-description">
+                    Book premium seats for the latest blockbusters.
+                </p>
+                <a asp-page="/Movies/Index" class="btn btn-hero">
+                    <i class="fas fa-play me-2"></i> VIEW NOW SHOWING
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll-indicator">
+        <span></span>
+    </div>
+</section>
+
+<!-- NOW SHOWING SECTION -->
+<section class="movies-section py-5">
+    <div class="container">
+        <div class="section-header d-flex justify-content-between align-items-center mb-4">
+            <h2 class="section-title">NOW SHOWING</h2>
+            <a asp-page="/Movies/Index" class="view-all-link">
+                VIEW ALL MOVIES <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+        </div>
+
+        @if (Model.ViewModel.NowShowingMovies.Any())
+        {
+            <div class="row g-4">
+                @foreach (var movie in Model.ViewModel.NowShowingMovies)
+                {
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="movie-card">
+                            <div class="movie-card-inner">
+                                <div class="movie-poster-wrap">
+                                    @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                                    {
+                                        <img src="@movie.PosterUrl" alt="@movie.Title" class="movie-poster" />
+                                    }
+                                    else
+                                    {
+                                        <div class="movie-poster-placeholder">
+                                            <i class="fas fa-film"></i>
+                                        </div>
+                                    }
+                                    <div class="movie-overlay">
+                                        <a asp-page="/Movies/Detail" asp-route-id="@movie.MovieId" class="play-btn">
+                                            <i class="fas fa-play"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="movie-info">
+                                    @if (movie.Genres.Any())
+                                    {
+                                        <div class="genre-tags mb-2">
+                                            @foreach (var genre in movie.Genres.Take(2))
+                                            {
+                                                <span class="genre-tag">@genre.ToUpper()</span>
+                                            }
+                                        </div>
+                                    }
+                                    <h5 class="movie-title">@movie.Title</h5>
+                                    <div class="movie-meta">
+                                        <span class="movie-duration">
+                                            <i class="fas fa-clock me-1"></i> @movie.DurationDisplay
+                                        </span>
+                                    </div>
+                                    <a asp-page="/Booking/SelectShowtime" asp-route-movieId="@movie.MovieId"
+                                       class="btn btn-book mt-2 w-100">
+                                        ĐẶT VÉ NGAY
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <i class="fas fa-film fa-3x text-muted mb-3"></i>
+                <p class="text-muted">Hiện chưa có phim đang chiếu.</p>
+            </div>
+        }
+    </div>
+</section>
+
+<!-- COMING SOON SECTION -->
+@if (Model.ViewModel.ComingSoonMovies.Any())
+{
+    <section class="movies-section py-5 coming-soon-section">
+        <div class="container">
+            <div class="section-header d-flex justify-content-between align-items-center mb-4">
+                <h2 class="section-title">SẮP CHIẾU</h2>
+            </div>
+            <div class="row g-4">
+                @foreach (var movie in Model.ViewModel.ComingSoonMovies.Take(4))
+                {
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="movie-card coming-soon-card">
+                            <div class="movie-card-inner">
+                                <div class="movie-poster-wrap">
+                                    @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                                    {
+                                        <img src="@movie.PosterUrl" alt="@movie.Title" class="movie-poster" />
+                                    }
+                                    else
+                                    {
+                                        <div class="movie-poster-placeholder">
+                                            <i class="fas fa-film"></i>
+                                        </div>
+                                    }
+                                    <div class="coming-soon-badge">SẮP CHIẾU</div>
+                                    <div class="movie-overlay">
+                                        <a asp-page="/Movies/Detail" asp-route-id="@movie.MovieId" class="play-btn">
+                                            <i class="fas fa-info-circle"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="movie-info">
+                                    @if (movie.Genres.Any())
+                                    {
+                                        <div class="genre-tags mb-2">
+                                            @foreach (var genre in movie.Genres.Take(2))
+                                            {
+                                                <span class="genre-tag">@genre.ToUpper()</span>
+                                            }
+                                        </div>
+                                    }
+                                    <h5 class="movie-title">@movie.Title</h5>
+                                    @if (movie.ReleaseDate.HasValue)
+                                    {
+                                        <div class="movie-meta">
+                                            <span class="movie-duration">
+                                                <i class="fas fa-calendar me-1"></i>
+                                                @movie.ReleaseDate.Value.ToString("dd/MM/yyyy")
+                                            </span>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}

@@ -1,0 +1,2190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\selectseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\selectseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\selectseat.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\selectseat.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\movies\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\movies\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\movies\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\movies\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\data\\cinemabookingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\data\\cinemabookingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.socketserver\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|solutionrelative:cinema.socketserver\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.socketserver\\handlers\\authhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|solutionrelative:cinema.socketserver\\handlers\\authhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\domainservices\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\domainservices\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\views\\staffusercontrols\\posview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\views\\staffusercontrols\\posview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\views\\staffusercontrols\\qrcodewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\views\\staffusercontrols\\qrcodewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\externalservice\\vietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\externalservice\\vietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\externalservice\\sepaywebhookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\externalservice\\sepaywebhookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\confirm.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\confirm.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\confirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\confirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\externalservice\\qrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\externalservice\\qrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C080D9BC-DF66-49FC-85D7-CA72AA018AFD}|HashPass\\HashPass.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\hashpass\\hashpass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C080D9BC-DF66-49FC-85D7-CA72AA018AFD}|HashPass\\HashPass.csproj|solutionrelative:hashpass\\hashpass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\domainservices\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\domainservices\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\services\\appauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\services\\appauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.socketserver\\tcpserverlistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|solutionrelative:cinema.socketserver\\tcpserverlistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.socketserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|solutionrelative:cinema.socketserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.socketserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E624122-9DB9-4A9F-84DA-3AF5E001EFD9}|Cinema.SocketServer\\Cinema.TcpServer.csproj|solutionrelative:cinema.socketserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\services\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\services\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\viewmodels\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\viewmodels\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\services\\appbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\services\\appbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\interfaces\\iappbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\interfaces\\iappbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\backgroundsservice\\bookingcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\backgroundsservice\\bookingcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\account\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\account\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\selectshowtime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\selectshowtime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\account\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\account\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\externalservice\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\externalservice\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\mapping\\bookingmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\mapping\\bookingmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\settings\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\settings\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\interfaces\\iappauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\interfaces\\iappauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\mapping\\moviemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\mapping\\moviemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\account\\mybookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\account\\mybookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\wwwroot\\js\\cinema.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\wwwroot\\js\\cinema.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\iqrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\iqrcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\backgroundsservice\\seatholdcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\backgroundsservice\\seatholdcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\ivietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\ivietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\irealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\irealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\externalservice\\signalrrealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\externalservice\\signalrrealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\hubs\\seathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\hubs\\seathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\seatholdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\seatholdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iseatholdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iseatholdrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\bookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\bookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\ibookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\ibookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\enums\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\enums\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\enums\\seattype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\enums\\seattype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\mapping\\seatmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\mapping\\seatmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\domainservices\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\domainservices\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\services\\appmovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\services\\appmovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\booking\\selectshowtime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\booking\\selectshowtime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\mapping\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\mapping\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\ipromotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\ipromotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\interfaces\\iappmovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\interfaces\\iappmovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\dtos\\showtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\dtos\\showtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pagesviewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pagesviewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pagesviewmodels\\bookingconfirmviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pagesviewmodels\\bookingconfirmviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pagesviewmodels\\moviedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pagesviewmodels\\moviedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pagesviewmodels\\homepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pagesviewmodels\\homepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\systemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\systemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\seatpricerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\seatpricerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\promotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\promotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\moviereviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\moviereviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\isystemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\isystemlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iseatpricerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iseatpricerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\iroomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\iroomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\imoviereviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\imoviereviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\interfaces\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\interfaces\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.infrastructure\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43DAD01C-D643-4543-A1BC-0C73616DD94D}|Cinema.Infrastructure\\Cinema.Infrastructure.csproj|solutionrelative:cinema.infrastructure\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.application\\dtos\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A6F47A-069C-496D-8241-1C28534F7F3B}|Cinema.Application\\Cinema.Application.csproj|solutionrelative:cinema.application\\dtos\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.web\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F835C8A1-A52C-934F-5FC7-1ADEEF030428}|Cinema.Web\\Cinema.Web.csproj|solutionrelative:cinema.web\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\enums\\moviestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\enums\\moviestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\seatprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\seatprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\seathold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\seathold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\entities\\moviereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\entities\\moviereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.core\\cinema.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F7BA45B-3627-4A92-87DF-D18967B3D0B6}|Cinema.Core\\Cinema.Core.csproj|solutionrelative:cinema.core\\cinema.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|d:\\ky_7\\prn222\\cinemabookingsystem_assprn222\\cinema.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4472E4B7-4A1C-4607-A8A5-24EA03D82533}|Cinema.WPF\\Cinema.WPF.csproj|solutionrelative:cinema.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 204,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SelectSeat.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T15:57:21.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Detail.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Movies\\Detail.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Movies\\Detail.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Movies\\Detail.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Movies\\Detail.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:29:47.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAIoBAAAAAAAAAAAYwEMCAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:51:42.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CinemaBookingDBContext.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Data\\CinemaBookingDBContext.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Data\\CinemaBookingDBContext.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Data\\CinemaBookingDBContext.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Data\\CinemaBookingDBContext.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T14:28:11.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Program.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Program.cs",
+              "RelativeToolTip": "Cinema.Web\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:03:41.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAAAA0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:49:47.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Cinema.WPF\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Cinema.WPF\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T22:29:51.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SePayWebHookService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\SePayWebHookService.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\ExternalService\\SePayWebHookService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\SePayWebHookService.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\ExternalService\\SePayWebHookService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:15:00.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Confirm.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\Confirm.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\Confirm.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\Confirm.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\Confirm.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T17:17:18.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:55:57.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwNEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T15:25:52.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T15:07:14.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\Program.cs",
+              "RelativeDocumentMoniker": "Cinema.SocketServer\\Program.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\Program.cs",
+              "RelativeToolTip": "Cinema.SocketServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:17:17.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "APPBookingService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPBookingService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Services\\APPBookingService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPBookingService.cs",
+              "RelativeToolTip": "Cinema.Application\\Services\\APPBookingService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAIAwwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:47:03.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T15:00:56.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Account\\Profile.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Account\\Profile.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAIwAQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-26T19:29:07.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SelectShowtime.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T15:39:37.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MyBookings.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\MyBookings.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Account\\MyBookings.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\MyBookings.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Account\\MyBookings.cshtml",
+              "ViewState": "AgIAANgAAAAAAAAAAIBJwO0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-26T18:51:55.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PhotoService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\PhotoService.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\ExternalService\\PhotoService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\PhotoService.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\ExternalService\\PhotoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:19:44.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\DTOs\\BookingDTO.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\BookingDTO.cs",
+              "RelativeToolTip": "Cinema.Application\\DTOs\\BookingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:43:14.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\DTOs\\UserDTO.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "Cinema.Application\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T20:04:30.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\BookingRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:49:23.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:53:03.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:40:13.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MovieMapping.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\MovieMapping.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Mapping\\MovieMapping.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\MovieMapping.cs",
+              "RelativeToolTip": "Cinema.Application\\Mapping\\MovieMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwDEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:46:47.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IQRCodeService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IQRCodeService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IQRCodeService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IQRCodeService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IQRCodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:35:23.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SeatHoldCleanupService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\BackgroundsService\\SeatHoldCleanupService.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\BackgroundsService\\SeatHoldCleanupService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\BackgroundsService\\SeatHoldCleanupService.cs",
+              "RelativeToolTip": "Cinema.Web\\BackgroundsService\\SeatHoldCleanupService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:23:03.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IVietQRService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IVietQRService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IVietQRService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IVietQRService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IVietQRService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:58:20.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Enums\\PaymentStatus.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "Cinema.Core\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:20:31.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IRealtimeService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IRealtimeService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IRealtimeService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IRealtimeService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IRealtimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:15:31.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Hubs\\NotificationHub.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:41:28.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "SeatHub.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Hubs\\SeatHub.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Hubs\\SeatHub.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Hubs\\SeatHub.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Hubs\\SeatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:40:57.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SignalRRealtimeService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\SignalRRealtimeService.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\ExternalService\\SignalRRealtimeService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\SignalRRealtimeService.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\ExternalService\\SignalRRealtimeService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:44:32.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "SeatHoldRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SeatHoldRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\SeatHoldRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SeatHoldRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\SeatHoldRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:57:22.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ISeatHoldRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatHoldRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\ISeatHoldRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatHoldRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\ISeatHoldRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:38:48.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "BookingSeatRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:42:05.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "SeatDTO.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\SeatDTO.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\DTOs\\SeatDTO.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\SeatDTO.cs",
+              "RelativeToolTip": "Cinema.Application\\DTOs\\SeatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:41:32.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "SeatMapping.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\SeatMapping.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Mapping\\SeatMapping.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\SeatMapping.cs",
+              "RelativeToolTip": "Cinema.Application\\Mapping\\SeatMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:47:05.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:53:52.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\MovieService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\DomainServices\\MovieService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\MovieService.cs",
+              "RelativeToolTip": "Cinema.Core\\DomainServices\\MovieService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T05:35:02.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SelectShowtime.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\SelectShowtime.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T03:43:03.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:53:01.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ShowtimeRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\ShowtimeRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\ShowtimeRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\ShowtimeRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\ShowtimeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:08:17.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ShowtimeDTO.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\ShowtimeDTO.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\DTOs\\ShowtimeDTO.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\ShowtimeDTO.cs",
+              "RelativeToolTip": "Cinema.Application\\DTOs\\ShowtimeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:40:01.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ISeatRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:01:29.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\PagesViewModels\\BookingViewModel.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\BookingViewModel.cs",
+              "RelativeToolTip": "Cinema.Web\\PagesViewModels\\BookingViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:12:37.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "BookingConfirmViewModel.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\BookingConfirmViewModel.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\PagesViewModels\\BookingConfirmViewModel.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\BookingConfirmViewModel.cs",
+              "RelativeToolTip": "Cinema.Web\\PagesViewModels\\BookingConfirmViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:14:07.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "MovieDetailViewModel.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\MovieDetailViewModel.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\PagesViewModels\\MovieDetailViewModel.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\MovieDetailViewModel.cs",
+              "RelativeToolTip": "Cinema.Web\\PagesViewModels\\MovieDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:06:40.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Booking.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Booking.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:01.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\MovieRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\MovieRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\MovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T05:59:30.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "CreateMovieDTO.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\CreateMovieDTO.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\DTOs\\CreateMovieDTO.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\DTOs\\CreateMovieDTO.cs",
+              "RelativeToolTip": "Cinema.Application\\DTOs\\CreateMovieDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:51:22.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Movie.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Movie.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Movie.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:36.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T15:26:33.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "Showtime.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Showtime.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Showtime.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Showtime.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Showtime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:49.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "BookingSeat.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\BookingSeat.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\BookingSeat.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\BookingSeat.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\BookingSeat.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:14.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "MovieStatus.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\MovieStatus.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Enums\\MovieStatus.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\MovieStatus.cs",
+              "RelativeToolTip": "Cinema.Core\\Enums\\MovieStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:14:29.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "SeatPrice.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\SeatPrice.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\SeatPrice.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\SeatPrice.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\SeatPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:44.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "SeatHold.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\SeatHold.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\SeatHold.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\SeatHold.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\SeatHold.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:39.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Seat.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Seat.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Seat.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:33.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Room.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Room.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Room.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:24.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Role.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Role.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:15.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "Promotion.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Promotion.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Promotion.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Promotion.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Promotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:10:07.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Payment.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Payment.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:58.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\Notification.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\Notification.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:51.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "MovieReview.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\MovieReview.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Entities\\MovieReview.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Entities\\MovieReview.cs",
+              "RelativeToolTip": "Cinema.Core\\Entities\\MovieReview.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:09:44.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "Cinema.Core.csproj",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Cinema.Core.csproj",
+              "RelativeDocumentMoniker": "Cinema.Core\\Cinema.Core.csproj",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Cinema.Core.csproj",
+              "RelativeToolTip": "Cinema.Core\\Cinema.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T15:07:09.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Cinema.WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:17:39.042Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 196,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Auth\\Login.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Auth\\Login.cshtml.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:27:24.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Cinema.Web\\appsettings.json",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\appsettings.json",
+              "RelativeToolTip": "Cinema.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T16:01:30.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Auth\\Register.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Auth\\Register.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:40:18.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SelectSeat.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\SelectSeat.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAE0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:41:06.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Cinema.WPF\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAzwCYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:31:40.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "Cinema.SocketServer\\ClientHandler.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\ClientHandler.cs",
+              "RelativeToolTip": "Cinema.SocketServer\\ClientHandler.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T21:45:19.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Movies\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Movies\\Detail.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Movies\\Detail.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Movies\\Detail.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAGsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T16:18:55.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Cinema.WPF\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:30:01.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthHandler.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\Handlers\\AuthHandler.cs",
+              "RelativeDocumentMoniker": "Cinema.SocketServer\\Handlers\\AuthHandler.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\Handlers\\AuthHandler.cs",
+              "RelativeToolTip": "Cinema.SocketServer\\Handlers\\AuthHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:03:56.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\BookingService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\DomainServices\\BookingService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\BookingService.cs",
+              "RelativeToolTip": "Cinema.Core\\DomainServices\\BookingService.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAMwNsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:56:03.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingStatus.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\BookingStatus.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Enums\\BookingStatus.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\BookingStatus.cs",
+              "RelativeToolTip": "Cinema.Core\\Enums\\BookingStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:21:34.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PosView.xaml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\StaffUserControls\\PosView.xaml.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\Views\\StaffUserControls\\PosView.xaml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\StaffUserControls\\PosView.xaml.cs",
+              "RelativeToolTip": "Cinema.WPF\\Views\\StaffUserControls\\PosView.xaml.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T00:03:36.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QRCodeWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\StaffUserControls\\QRCodeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\Views\\StaffUserControls\\QRCodeWindow.xaml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Views\\StaffUserControls\\QRCodeWindow.xaml.cs",
+              "RelativeToolTip": "Cinema.WPF\\Views\\StaffUserControls\\QRCodeWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T00:29:59.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Confirm.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\Confirm.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Booking\\Confirm.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Booking\\Confirm.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Booking\\Confirm.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:33:23.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VietQRService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\VietQRService.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\ExternalService\\VietQRService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\VietQRService.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\ExternalService\\VietQRService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T23:47:33.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TcpServerListener.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\TcpServerListener.cs",
+              "RelativeDocumentMoniker": "Cinema.SocketServer\\TcpServerListener.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\TcpServerListener.cs",
+              "RelativeToolTip": "Cinema.SocketServer\\TcpServerListener.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T21:44:43.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "APPAuthService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPAuthService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Services\\APPAuthService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPAuthService.cs",
+              "RelativeToolTip": "Cinema.Application\\Services\\APPAuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:02:07.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\AuthService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\DomainServices\\AuthService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\DomainServices\\AuthService.cs",
+              "RelativeToolTip": "Cinema.Core\\DomainServices\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T15:11:07.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QRCodeService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\QRCodeService.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\ExternalService\\QRCodeService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\ExternalService\\QRCodeService.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\ExternalService\\QRCodeService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:40:24.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HashPass.csproj",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\HashPass\\HashPass.csproj",
+              "RelativeDocumentMoniker": "HashPass\\HashPass.csproj",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\HashPass\\HashPass.csproj",
+              "RelativeToolTip": "HashPass\\HashPass.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-27T23:31:38.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:59:22.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TcpClientService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Services\\TcpClientService.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\Services\\TcpClientService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\Services\\TcpClientService.cs",
+              "RelativeToolTip": "Cinema.WPF\\Services\\TcpClientService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T21:54:45.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\App.xaml",
+              "RelativeDocumentMoniker": "Cinema.WPF\\App.xaml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\App.xaml",
+              "RelativeToolTip": "Cinema.WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T22:59:07.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\App.xaml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\App.xaml.cs",
+              "RelativeToolTip": "Cinema.WPF\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:59:05.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\appsettings.json",
+              "RelativeDocumentMoniker": "Cinema.SocketServer\\appsettings.json",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.SocketServer\\appsettings.json",
+              "RelativeToolTip": "Cinema.SocketServer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-27T22:56:06.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "Cinema.WPF\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T21:53:56.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "Cinema.WPF\\ViewModels\\ObservableObject.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.WPF\\ViewModels\\ObservableObject.cs",
+              "RelativeToolTip": "Cinema.WPF\\ViewModels\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T21:53:04.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAPPBookingService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPBookingService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Interfaces\\IAPPBookingService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPBookingService.cs",
+              "RelativeToolTip": "Cinema.Application\\Interfaces\\IAPPBookingService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:49:52.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IBookingService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IBookingService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IBookingService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IBookingService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAEBVwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:08:50.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BookingCleanUpService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\BackgroundsService\\BookingCleanUpService.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\BackgroundsService\\BookingCleanUpService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\BackgroundsService\\BookingCleanUpService.cs",
+              "RelativeToolTip": "Cinema.Web\\BackgroundsService\\BookingCleanUpService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T17:42:05.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Profile.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\Profile.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Account\\Profile.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\Profile.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Account\\Profile.cshtml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv0YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:29:12.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "BookingMapping.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\BookingMapping.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Mapping\\BookingMapping.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\BookingMapping.cs",
+              "RelativeToolTip": "Cinema.Application\\Mapping\\BookingMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:57:05.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CloudinarySettings.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Settings\\CloudinarySettings.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Settings\\CloudinarySettings.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Settings\\CloudinarySettings.cs",
+              "RelativeToolTip": "Cinema.Core\\Settings\\CloudinarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:16:04.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IAPPAuthService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPAuthService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Interfaces\\IAPPAuthService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPAuthService.cs",
+              "RelativeToolTip": "Cinema.Application\\Interfaces\\IAPPAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T15:51:00.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MyBookings.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\MyBookings.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Account\\MyBookings.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Account\\MyBookings.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Account\\MyBookings.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBJwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:52:03.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "cinema.js",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\wwwroot\\js\\cinema.js",
+              "RelativeDocumentMoniker": "Cinema.Web\\wwwroot\\js\\cinema.js",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\wwwroot\\js\\cinema.js",
+              "RelativeToolTip": "Cinema.Web\\wwwroot\\js\\cinema.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-26T20:07:56.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:52:02.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IBookingSeatRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:29:30.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Enums\\TicketStatus.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\TicketStatus.cs",
+              "RelativeToolTip": "Cinema.Core\\Enums\\TicketStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:27:54.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "SeatType.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\SeatType.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Enums\\SeatType.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Enums\\SeatType.cs",
+              "RelativeToolTip": "Cinema.Core\\Enums\\SeatType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:18:15.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IGenreRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IGenreRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:30:54.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:41:01.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Privacy.cshtml",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T15:10:48.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:49:57.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "APPMovieService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPMovieService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Services\\APPMovieService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Services\\APPMovieService.cs",
+              "RelativeToolTip": "Cinema.Application\\Services\\APPMovieService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:04:39.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "UserMapping.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\UserMapping.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Mapping\\UserMapping.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Mapping\\UserMapping.cs",
+              "RelativeToolTip": "Cinema.Application\\Mapping\\UserMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T15:56:02.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "IShowtimeRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IShowtimeRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IShowtimeRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IShowtimeRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IShowtimeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:00:22.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "IAPPMovieService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPMovieService.cs",
+              "RelativeDocumentMoniker": "Cinema.Application\\Interfaces\\IAPPMovieService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Application\\Interfaces\\IAPPMovieService.cs",
+              "RelativeToolTip": "Cinema.Application\\Interfaces\\IAPPMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:20:12.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "IPromotionRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IPromotionRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IPromotionRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IPromotionRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IPromotionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:34:18.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Cinema.Web\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:32:33.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "HomePageViewModel.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\HomePageViewModel.cs",
+              "RelativeDocumentMoniker": "Cinema.Web\\PagesViewModels\\HomePageViewModel.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Web\\PagesViewModels\\HomePageViewModel.cs",
+              "RelativeToolTip": "Cinema.Web\\PagesViewModels\\HomePageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:05:03.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IMovieService.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Services\\IMovieService.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Services\\IMovieService.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Services\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T17:08:18.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "SystemLogRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SystemLogRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\SystemLogRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SystemLogRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\SystemLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:58:43.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "SeatPriceRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SeatPriceRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\SeatPriceRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\SeatPriceRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\SeatPriceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:58:03.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "RoomRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\RoomRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\RoomRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\RoomRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\RoomRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:56:29.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:52:51.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "PromotionRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\PromotionRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\PromotionRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\PromotionRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\PromotionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:51:13.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "NotificationRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\NotificationRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\NotificationRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\NotificationRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\NotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:48:29.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "MovieReviewRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\MovieReviewRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\MovieReviewRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\MovieReviewRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\MovieReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:45:39.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "GenreRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\GenreRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Infrastructure\\Repositories\\GenreRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Infrastructure\\Repositories\\GenreRepository.cs",
+              "RelativeToolTip": "Cinema.Infrastructure\\Repositories\\GenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:44:07.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "ISystemLogRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISystemLogRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\ISystemLogRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISystemLogRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\ISystemLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:40:24.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "ISeatPriceRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatPriceRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\ISeatPriceRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\ISeatPriceRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\ISeatPriceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:39:38.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IRoleRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRoleRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:36:37.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "IRoomRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRoomRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IRoomRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IRoomRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IRoomRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:37:19.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:33:43.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "IMovieReviewRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IMovieReviewRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IMovieReviewRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IMovieReviewRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IMovieReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:32:01.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "INotificationRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\INotificationRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\INotificationRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\INotificationRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\INotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:33:01.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Cinema.Core\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "ToolTip": "D:\\Ky_7\\PRN222\\CinemaBookingSystem_AssPRN222\\Cinema.Core\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "RelativeToolTip": "Cinema.Core\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:19:33.971Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

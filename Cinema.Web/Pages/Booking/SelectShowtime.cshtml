@@ -1,0 +1,92 @@
+﻿@page "{movieId:int}"
+@model Cinema.Web.Pages.Booking.SelectShowtimeModel
+@{
+    ViewData["Title"] = "Chọn suất chiếu";
+}
+
+<section class="page-hero py-4">
+    <div class="container">
+        <h2 class="page-title">CHỌN <span class="text-accent">SUẤT CHIẾU</span></h2>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-page="/Index">Trang chủ</a></li>
+                <li class="breadcrumb-item"><a asp-page="/Movies/Index">Phim</a></li>
+                <li class="breadcrumb-item active">Chọn suất chiếu</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        @if (Model.Movie != null)
+        {
+            <div class="row mb-5">
+                <div class="col-md-2">
+                    @if (!string.IsNullOrEmpty(Model.Movie.PosterUrl))
+                    {
+                        <img src="@Model.Movie.PosterUrl" alt="@Model.Movie.Title" class="img-fluid rounded" />
+                    }
+                </div>
+                <div class="col-md-10 d-flex flex-column justify-content-center ps-4">
+                    <div class="genre-tags mb-2">
+                        @foreach (var g in Model.Movie.Genres.Take(3))
+                        {
+                            <span class="genre-tag">@g.ToUpper()</span>
+                        }
+                    </div>
+                    <h3 class="movie-title">@Model.Movie.Title</h3>
+                    <p class="text-muted"><i class="fas fa-clock me-1"></i> @Model.Movie.DurationDisplay</p>
+                </div>
+            </div>
+        }
+
+        <!-- Date Picker -->
+        <div class="date-picker-strip mb-4">
+            @for (int i = 0; i < 7; i++)
+            {
+                var date = DateTime.Today.AddDays(i);
+                var isSelected = Model.SelectedDate?.Date == date.Date;
+                <a asp-page="/Booking/SelectShowtime"
+                   asp-route-movieId="@Model.MovieId"
+                   asp-route-date="@date.ToString("yyyy-MM-dd")"
+                   class="date-btn @(isSelected ? "active" : "")">
+                    <span class="date-day">@date.ToString("ddd")</span>
+                    <span class="date-num">@date.ToString("dd")</span>
+                    <span class="date-month">@date.ToString("MMM")</span>
+                </a>
+            }
+        </div>
+
+        @if (Model.Showtimes.Any())
+        {
+            <div class="row g-3">
+                @foreach (var showtime in Model.Showtimes)
+                {
+                    <div class="col-md-6 col-lg-4">
+                        <div class="showtime-card">
+                            <div class="showtime-info">
+                                <div class="showtime-time">@showtime.StartTime?.ToString("HH:mm")</div>
+                                <div class="showtime-end text-muted small">Kết thúc: @showtime.EndTime?.ToString("HH:mm")</div>
+                                <div class="showtime-room">
+                                    <i class="fas fa-door-open me-1 text-accent"></i> @showtime.RoomName
+                                </div>
+                                <div class="showtime-price text-accent fw-bold">@showtime.PriceDisplay</div>
+                            </div>
+                            <a asp-page="/Booking/SelectSeat"
+                               asp-route-showtimeId="@showtime.ShowtimeId"
+                               class="btn btn-book">CHỌN GHẾ</a>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <i class="fas fa-calendar-times fa-3x text-muted mb-3"></i>
+                <p class="text-muted">Không có suất chiếu nào cho ngày này.</p>
+            </div>
+        }
+    </div>
+</section>

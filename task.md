@@ -1,0 +1,24 @@
+# Cinema Booking System - Task Checklist
+
+- [x] Giai đoạn 1: Foundation (Core & Infrastructure)
+  - [x] Thiết kế và tạo các Entities (User, Movie, Genre, Room, Seat, Showtime, Booking, Ticket, etc.)
+  - [x] Thiết lập \`CinemaDbContext\` với Entity Framework Core
+  - [x] Xây dựng các base Interface & Repositories
+  - [x] Cài đặt các Application Services cốt lõi (MovieService, BookingService, v.v.)
+- [ ] Giai đoạn 2: Khách hàng (Web Application) - *Ưu tiên số 1*
+  - [x] Trang Chủ & Danh mục phim chiếu
+  - [] Tính năng Đăng ký / Đăng nhập
+  - [x] Đặt vé: Chọn rạp, phim, suất chiếu
+  - [x] Đặt vé: Giao diện sơ đồ ghế & chọn ghế
+  - [] Thanh toán & Tạo vé kèm QR code
+  - [] Quản lý tài khoản & Danh sách vé đã đặt
+- [ ] Giai đoạn 3: Realtime Engine (Socket Server TCP) - *Ưu tiên số 2*
+  - [ ] Khởi tạo TCP Server lắng nghe kết nối
+  - [ ] Xây dựng giao thức nhận/giao bản tin (Seat Lock / Seat Unlock)
+  - [ ] Xử lý quản lý các Client (WPF) kết nối đồng thời và tính năng Broadcast
+- [ ] Giai đoạn 4: Quản lý & Nhân viên (WPF Application) - *Ưu tiên số 3*
+  - [ ] Cài đặt kiến trúc MVVM cơ bản & tích hợp TCP Client
+  - [ ] Chức năng Quản lý: CRUD Phim, Thể loại, Suất chiếu, Phòng chiếu
+  - [ ] Chức năng Quản lý: Báo cáo doanh thu & Thống kê
+  - [ ] Chức năng Nhân viên: Quét QR mã vé để kiểm tra tính hợp lệ
+  - [ ] Chức năng Nhân viên: Hiển thị sơ đồ ghế và cập nhật trạng thái đặt/giữ ghế realtime qua socket

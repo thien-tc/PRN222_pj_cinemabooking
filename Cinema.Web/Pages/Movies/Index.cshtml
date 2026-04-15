@@ -1,0 +1,125 @@
+﻿@page
+@model Cinema.Web.Pages.Movies.IndexModel
+@{
+    ViewData["Title"] = "Tất Cả Phim - CineVerse";
+}
+
+<section class="page-hero py-5">
+    <div class="container">
+        <h1 class="page-title">PHIM <span class="text-accent">ĐIỆN ẢNH</span></h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-page="/Index">Trang chủ</a></li>
+                <li class="breadcrumb-item active">Tất cả phim</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <!-- Filter Tabs -->
+        <ul class="nav filter-tabs mb-4" id="movieTabs">
+            <li class="nav-item">
+                <button class="nav-link active" data-filter="all">Tất cả</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-filter="showing">Đang chiếu</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-filter="coming">Sắp chiếu</button>
+            </li>
+        </ul>
+
+        <div class="row g-4" id="moviesGrid">
+            @foreach (var movie in Model.AllMovie)
+            {
+                <div class="col-12 col-sm-6 col-lg-3 movie-item" data-status="@movie.Status">
+                    <div class="movie-card">
+                        <div class="movie-card-inner">
+                            <div class="movie-poster-wrap">
+                                @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                                {
+                                    <img src="@movie.PosterUrl" alt="@movie.Title" class="movie-poster" />
+                                }
+                                else
+                                {
+                                    <div class="movie-poster-placeholder">
+                                        <i class="fas fa-film"></i>
+                                    </div>
+                                }
+                                <div class="movie-status-badge @(movie.Status == 1 ? "badge-showing" : "badge-coming")">
+                                    @movie.StatusDisplay
+                                </div>
+                                <div class="movie-overlay">
+                                    <a asp-page="/Movies/Detail" asp-route-id="@movie.MovieId" class="play-btn">
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="movie-info">
+                                @if (movie.Genres.Any())
+                                {
+                                    <div class="genre-tags mb-2">
+                                        @foreach (var genre in movie.Genres.Take(2))
+                                        {
+                                            <span class="genre-tag">@genre.ToUpper()</span>
+                                        }
+                                    </div>
+                                }
+                                <h5 class="movie-title">@movie.Title</h5>
+                                <div class="movie-meta">
+                                    <span class="movie-duration">
+                                        <i class="fas fa-clock me-1"></i> @movie.DurationDisplay
+                                    </span>
+                                </div>
+                                @if (movie.Status == 1)
+                                {
+                                    <a asp-page="/Booking/SelectShowtime" asp-route-movieId="@movie.MovieId"
+                                       class="btn btn-book mt-2 w-100">ĐẶT VÉ NGAY</a>
+                                }
+                                else
+                                {
+                                    <a asp-page="/Movies/Detail" asp-route-id="@movie.MovieId"
+                                       class="btn btn-outline-secondary mt-2 w-100">XEM CHI TIẾT</a>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        @if (!Model.AllMovie.Any())
+        {
+            <div class="text-center py-5">
+                <i class="fas fa-film fa-3x text-muted mb-3"></i>
+                <p class="text-muted">Chưa có phim nào.</p>
+            </div>
+        }
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('.filter-tabs .nav-link').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filter-tabs .nav-link').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const filter = this.dataset.filter;
+                document.querySelectorAll('.movie-item').forEach(item => {
+                    const status = item.dataset.status;
+                    if (filter === 'all') {
+                        item.style.display = '';
+                    } else if (filter === 'showing' && status === '1') {
+                        item.style.display = '';
+                    } else if (filter === 'coming' && status === '0') {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+}

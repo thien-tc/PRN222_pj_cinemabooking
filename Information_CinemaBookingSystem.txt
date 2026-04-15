@@ -1,0 +1,380 @@
+Ok, mình sẽ mô tả **toàn bộ dự án Cinema Booking System** theo cách mà bạn có thể dùng luôn cho **proposal / report / README**. Mình viết theo cấu trúc rõ ràng để bạn dễ hiểu và dễ trình bày. 🎬
+
+---
+
+# 1. Tổng quan dự án
+
+**Cinema Booking System** là hệ thống cho phép khách hàng tìm kiếm phim, đặt vé xem phim trực tuyến và quản lý vé đã đặt. Hệ thống cũng hỗ trợ nhân viên rạp chiếu phim kiểm tra vé của khách hàng và giúp quản lý theo dõi doanh thu, quản lý phim, suất chiếu và các thông tin vận hành của rạp.
+
+Mục tiêu của hệ thống:
+
+* Cung cấp nền tảng **đặt vé xem phim trực tuyến** cho khách hàng.
+* Giúp nhân viên **soát vé nhanh chóng bằng mã vé hoặc QR code**.
+* Giúp quản lý **theo dõi doanh thu, quản lý phim và suất chiếu**.
+* Giải quyết các bài toán thực tế như:
+
+  * giữ ghế tạm thời
+  * tránh đặt trùng ghế
+  * kiểm tra vé hợp lệ
+  * báo cáo doanh thu.
+
+Hệ thống gồm **3 ứng dụng chính**:
+
+* Web Application cho khách hàng
+* WPF Application cho nhân viên và quản lý
+* Socket Server để giao tiếp giữa hệ thống nội bộ.
+
+---
+
+# 2. Các Actor trong hệ thống
+
+Hệ thống có **3 actor chính**.
+
+### 1. Customer (Khách hàng)
+
+Khách hàng là người sử dụng **Web Application** để tìm kiếm phim và đặt vé.
+
+Chức năng chính:
+
+* đăng ký tài khoản
+* đăng nhập
+* tìm kiếm phim
+* xem chi tiết phim
+* chọn suất chiếu
+* chọn ghế
+* đặt vé
+* thanh toán
+* xem vé đã đặt
+* xem lịch sử đặt vé.
+
+---
+
+### 2. Staff (Nhân viên rạp)
+
+Nhân viên sử dụng **WPF Application** để soát vé tại rạp.
+
+Chức năng chính:
+
+* đăng nhập hệ thống
+* quét QR vé của khách
+* nhập mã vé để kiểm tra
+* xem danh sách suất chiếu hôm nay
+* xem sơ đồ ghế
+* xem thông tin vé.
+
+---
+
+### 3. Manager (Quản lý rạp)
+
+Quản lý sử dụng **WPF Application** để quản lý hệ thống.
+
+Chức năng chính:
+
+* quản lý phim
+* quản lý thể loại
+* quản lý suất chiếu
+* quản lý phòng chiếu
+* quản lý khuyến mãi
+* quản lý tài khoản nhân viên
+* xem báo cáo doanh thu
+* xem thống kê phim bán chạy.
+
+---
+
+# 3. Các chức năng của hệ thống
+
+## 3.1 Chức năng của Customer
+
+Khách hàng sử dụng Web App để đặt vé.
+
+Các màn hình chính:
+
+1. Trang chủ
+   hiển thị phim đang chiếu và phim sắp chiếu.
+
+2. Danh sách phim
+   cho phép tìm kiếm và lọc phim theo thể loại.
+
+3. Chi tiết phim
+   hiển thị thông tin phim, trailer và danh sách suất chiếu.
+
+4. Chọn suất chiếu
+   khách hàng chọn rạp, ngày và giờ chiếu.
+
+5. Chọn ghế
+   hiển thị sơ đồ ghế trong phòng chiếu.
+
+6. Thanh toán
+   xác nhận ghế và thanh toán vé.
+
+7. Vé của tôi
+   hiển thị danh sách vé đã đặt.
+
+8. Chi tiết vé
+   hiển thị thông tin vé và QR code.
+
+9. Tài khoản
+   cho phép cập nhật thông tin cá nhân.
+
+10. Đăng nhập / đăng ký
+    quản lý tài khoản người dùng.
+
+---
+
+## 3.2 Chức năng của Staff
+
+Nhân viên sử dụng WPF để soát vé.
+
+Các màn hình:
+
+1. đăng nhập
+2. dashboard
+3. soát vé bằng mã hoặc QR
+4. hiển thị kết quả soát vé
+5. danh sách suất chiếu hôm nay
+6. sơ đồ ghế của suất chiếu
+7. thông tin cá nhân.
+
+---
+
+## 3.3 Chức năng của Manager
+
+Quản lý hệ thống rạp.
+
+Các màn hình:
+
+1. dashboard thống kê
+2. quản lý phim
+3. quản lý thể loại
+4. quản lý suất chiếu
+5. quản lý phòng chiếu
+6. quản lý khuyến mãi
+7. quản lý tài khoản
+8. báo cáo doanh thu
+9. thống kê phim bán chạy
+10. cấu hình hệ thống.
+
+---
+
+# 4. Các bài toán thực tế trong hệ thống
+
+Hệ thống cần giải quyết một số bài toán quan trọng.
+
+### 1. Seat Hold (giữ ghế tạm thời)
+
+Khi khách chọn ghế, hệ thống sẽ giữ ghế trong khoảng **5 phút** để tránh người khác đặt cùng ghế.
+
+---
+
+### 2. Double Booking
+
+Hệ thống phải đảm bảo **một ghế chỉ được đặt một lần cho mỗi suất chiếu**.
+
+---
+
+### 3. Ticket Validation
+
+Nhân viên phải kiểm tra vé hợp lệ bằng **QR code hoặc mã vé**.
+
+---
+
+### 4. Revenue Report
+
+Quản lý cần xem báo cáo doanh thu theo:
+
+* ngày
+* tháng
+* phim.
+
+---
+
+# 5. Kiến trúc hệ thống
+
+Dự án sử dụng kiến trúc **Clean Architecture với nhiều layer**.
+
+Các layer:
+
+* Core (domain entities)
+* Infrastructure (database)
+* Application (business logic)
+* Web (customer UI)
+* Internal System (socket + WPF).
+
+---
+
+# 6. Cấu trúc folder của Solution
+
+```text
+CinemaBookingSystem
+│
+├── 01_Core
+│   └── Cinema.Core
+│
+├── 02_Infrastructure
+│   └── Cinema.Infrastructure
+│
+├── 03_Application
+│   └── Cinema.Application
+│
+├── 04_WebApp
+│   └── Cinema.Web
+│
+└── 05_InternalSystem
+    ├── Cinema.SocketServer
+    └── Cinema.WPF
+```
+
+---
+
+# 7. Cấu trúc các layer
+
+## 7.1 Core Layer
+
+Chứa domain entities và enums.
+
+Ví dụ:
+
+* User
+* Movie
+* Genre
+* Room
+* Seat
+* Showtime
+* Booking
+* BookingSeat.
+
+---
+
+## 7.2 Infrastructure Layer
+
+Chứa phần làm việc với database.
+
+Bao gồm:
+
+* DbContext
+* Repository
+* UnitOfWork
+* EF Core migrations.
+
+---
+
+## 7.3 Application Layer
+
+Chứa business logic.
+
+Bao gồm các service:
+
+* MovieService
+* ShowtimeService
+* BookingService
+* SeatService
+* ReportService.
+
+---
+
+## 7.4 Web Application
+
+Web App được xây dựng bằng **ASP.NET Razor Pages**.
+
+Chức năng:
+
+* hiển thị phim
+* đặt vé
+* quản lý tài khoản.
+
+---
+
+## 7.5 Internal System
+
+Bao gồm:
+
+### Socket Server
+
+dùng để giao tiếp giữa hệ thống và WPF client.
+
+### WPF Application
+
+ứng dụng nội bộ cho staff và manager.
+
+---
+
+# 8. Database của hệ thống
+
+Hệ thống sử dụng SQL Server.
+
+Các bảng chính:
+
+* Users
+* Roles
+* Movies
+* Genres
+* MovieGenres
+* Cinemas
+* Rooms
+* Seats
+* Showtimes
+* SeatHolds
+* Bookings
+* BookingSeats
+* Promotions.
+
+---
+
+# 9. Flow hoạt động của hệ thống
+
+Quy trình đặt vé:
+
+1. khách hàng chọn phim
+2. chọn suất chiếu
+3. chọn ghế
+4. hệ thống giữ ghế tạm thời
+5. khách thanh toán
+6. hệ thống tạo booking
+7. hệ thống tạo QR ticket
+8. khách đến rạp
+9. nhân viên quét QR
+10. hệ thống xác nhận vé hợp lệ.
+
+---
+
+# 10. Công nghệ sử dụng
+
+Các công nghệ chính:
+
+Backend
+
+* ASP.NET Core
+* Entity Framework Core
+* SQL Server
+
+Frontend
+
+* Razor Pages
+* Bootstrap
+
+Desktop Application
+
+* WPF (MVVM)
+
+Communication
+
+* TCP Socket
+
+---
+
+✅ Như vậy dự án này là một hệ thống **đặt vé rạp chiếu phim hoàn chỉnh** gồm:
+
+* Web cho khách hàng
+* WPF cho nhân viên và quản lý
+* Socket server cho giao tiếp nội bộ
+* Database để quản lý dữ liệu.
+
+---
+
+Nếu bạn muốn, mình có thể viết thêm **3 phần cực quan trọng cho report đồ án**:
+
+1️⃣ **Use Case Diagram cho 3 actor**
+2️⃣ **ERD database chuẩn cho hệ thống**
+3️⃣ **Sequence Diagram cho flow đặt vé**
+
+Ba cái này thường là **phần giúp report nhìn rất “pro” và dễ được điểm cao**.

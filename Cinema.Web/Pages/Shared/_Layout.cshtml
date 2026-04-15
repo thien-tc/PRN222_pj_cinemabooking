@@ -1,0 +1,253 @@
+@using Microsoft.AspNetCore.Http
+@using Cinema.Core.Interfaces.Repositories
+@using System.Security.Claims
+@inject IHttpContextAccessor HttpContextAccessor
+@inject IUnitOfWork UnitOfWork
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CineVerse</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/css/cinema.css" asp-append-version="true" />
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg cinema-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" asp-page="/Index">
+                <span class="brand-icon"><i class="fas fa-film"></i></span>
+                <span class="brand-name">CINE<span class="text-accent">VERSE</span></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-page="/Index">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-page="/Movies/Index">Phim</a>
+                    </li>
+                    @* <li class="nav-item"> *@
+                    @*     <a class="nav-link" href="#">Khuyến mãi</a> *@
+                    @* </li> *@
+                    @* <li class="nav-item"> *@
+                    @*     <a class="nav-link" href="#">Giới thiệu</a> *@
+                    @* </li> *@
+                    @if (User?.Identity?.IsAuthenticated == true)
+                    {
+                        // KHAI BÁO BIẾN C# NGAY TRONG BLOCK IF (Không cần dùng thẻ @{ ... })
+                        int userId = 0;
+                        var userIdStr = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+                        int.TryParse(userIdStr, out userId);
+
+                        var allMyNotifs = await UnitOfWork.NotificationRepository.FindAsync(n => n.UserId == userId);
+                        var safeNotifs = allMyNotifs ?? Enumerable.Empty<Cinema.Core.Entities.Notification>();
+                        var displayNotifs = safeNotifs.OrderByDescending(n => n.CreatedAt).Take(10).ToList();
+                        var unreadCount = safeNotifs.Count(n => n.IsRead == false);
+                        <!-- BẮT ĐẦU HTML GIAO DIỆN CHUÔNG -->
+                        <li class="nav-item dropdown me-3 position-relative">
+                            <a class="nav-link text-white" href="#" id="notificationDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-bell fs-5"></i>
+                                <!-- Số chấm đỏ -->
+                                <span id="notif-count" class="position-absolute top-25 start-75 translate-middle badge rounded-pill bg-danger" style="display: @(unreadCount == 0 ? "none" : "inline-block"); font-size: 0.65em;">
+                                    @unreadCount
+                                </span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow-lg" aria-labelledby="notificationDropdown" id="notif-list" style="width: 320px; max-height: 400px; overflow-y: auto;">
+                                <li><h6 class="dropdown-header">Thông báo mới (@unreadCount chưa đọc)</h6></li>
+                                <!-- Dùng if thẳng luôn vì đang ở trong thẻ HTML rẽ nhánh -->
+                                @if (displayNotifs.Any())
+                                {
+                                    foreach (var notif in displayNotifs)
+                                    {
+                                        <li>
+                                            <a class="dropdown-item py-2" href="#">
+                                                <strong class="text-accent">@notif.Title</strong><br>
+                                                <small class="text-wrap">@notif.Message</small><br>
+                                                <span class="text-muted" style="font-size: 0.7em;">@notif.CreatedAt?.ToString("dd/MM HH:mm")</span>
+                                            </a>
+                                        </li>
+                                    }
+                                    <li id="empty-notif" style="display: none;"></li>
+                                }
+                                else
+                                {
+                                    <li class="text-center p-2 text-muted small" id="empty-notif">Không có thông báo nào</li>
+                                }
+                            </ul>
+                        </li>
+                        <!-- Hiển thị Avatar Người dùng khi đã Đăng nhập (Phần code cũ của bạn) -->
+                        <li class="nav-item dropdown ms-lg-3">
+                            <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-user-circle fs-5 text-accent"></i>
+                                <span class="fw-semibold">@User.Identity.Name</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow" aria-labelledby="userDropdown">
+                                <li><a class="dropdown-item py-2" asp-page="/Account/Profile"><i class="fas fa-id-card me-2 text-muted"></i> Hồ sơ cá nhân</a></li>
+                                <li><a class="dropdown-item py-2" asp-page="/Account/MyBookings"><i class="fas fa-history me-2 text-muted"></i> Lịch sử đặt vé</a></li>
+                                <li><hr class="dropdown-divider border-secondary"></li>
+                                <li>
+                                    <form method="post" asp-page="/Auth/Login" asp-page-handler="Logout">
+                                        <button type="submit" class="dropdown-item text-danger py-2">
+                                            <i class="fas fa-sign-out-alt me-2"></i> Đăng xuất
+                                        </button>
+                                    </form>
+                                </li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <!-- Hiển thị khi chưa Đăng nhập -->
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn btn-outline-accent" asp-page="/Auth/Login">
+                                <i class="fas fa-user me-1"></i> Đăng nhập
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-accent ms-2" asp-page="/Auth/Register" style="background:#e50914;color:#fff;border:none;padding:8px 18px;border-radius:6px;font-size:0.85rem;font-weight:600;">
+                                Đăng ký
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="cinema-footer py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="footer-brand mb-3">
+                        <i class="fas fa-film me-2 text-accent"></i>
+                        <span class="fw-bold fs-5">CINE<span class="text-accent">VERSE</span></span>
+                    </div>
+                    <p class="text-muted small">Hệ thống đặt vé xem phim trực tuyến hàng đầu Việt Nam. Trải nghiệm điện ảnh đỉnh cao cùng CineVerse.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="footer-heading">Phim</h6>
+                    <ul class="footer-links">
+                        <li><a asp-page="/Movies/Index">Đang chiếu</a></li>
+                        <li><a asp-page="/Movies/Index">Sắp chiếu</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="footer-heading">Hỗ trợ</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Liên hệ</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Chính sách</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="footer-heading">Kết nối với chúng tôi</h6>
+                    <div class="social-links d-flex gap-3 mb-3">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                    <p class="text-muted small">
+                        <i class="fas fa-envelope me-1 text-accent"></i> support@cineverse.vn
+                    </p>
+                    <p class="text-muted small">
+                        <i class="fas fa-phone me-1 text-accent"></i> 1900 - CINE
+                    </p>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4" />
+            <p class="text-center text-muted small mb-0">
+                &copy; 2025 CineVerse. Tất cả quyền được bảo lưu.
+            </p>
+        </div>
+    </footer>
+    <!-- Cục hiển thị Toast góc màn hình -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+        <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header bg-dark text-white border-bottom border-secondary">
+                <i class="fas fa-bell text-warning me-2"></i>
+                <strong class="me-auto" id="toast-title">Thông báo</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body bg-light text-dark fw-bold" id="toast-body">
+                <!-- Nội dung sẽ được cập nhật bằng JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="~/js/cinema.js" asp-append-version="true"></script>
+    @if (User.Identity!.IsAuthenticated)
+    {
+        <script src="~/microsoft-signalr/signalr.min.js"></script>
+        <script>
+            // Khởi tạo SignalR để nghe thông báo cá nhân
+            const notifConnection = new signalR.HubConnectionBuilder()
+                .withUrl("/notificationHub")
+                .withAutomaticReconnect()
+                .build();
+
+            notifConnection.start().then(() => {
+                console.log("🔔 Connected to Notification Hub");
+            }).catch(err => console.error(err.toString()));
+            // Hàm được Server (SignalR) kích hoạt khi có thông báo TRỰC TIẾP
+            notifConnection.on("ReceiveNotification", (title, message) => {
+                let badgeCount = document.getElementById("notif-count");
+
+                // 1. Lấy con số trên UI hiện tại cộng thêm 1
+                let currentCount = parseInt(badgeCount.innerText) || 0;
+                currentCount++;
+
+                badgeCount.innerText = currentCount;
+                badgeCount.style.display = "inline-block";
+                // 2. Thêm HTML vào khung dropdown
+                document.getElementById("empty-notif").style.display = "none";
+                let notifList = document.getElementById("notif-list");
+                let newItem = document.createElement("li");
+
+                // Tạo giao diện của 1 dòng thông báo vừa bay tới
+                newItem.innerHTML = `<a class="dropdown-item py-2" href="#">
+                                        <strong class="text-accent">${title}</strong><br>
+                                        <small class="text-wrap">${message}</small><br>
+                                        <span class="text-muted" style="font-size: 0.7em;">Vừa xong</span>
+                                     </a>`;
+
+                // Chèn vào đầu danh sách (dưới cái Header)
+                notifList.insertBefore(newItem, notifList.children[1]);
+                // 3. Hiển thị Popup Toast góc phải màn hình
+                document.getElementById("toast-title").innerText = title;
+                document.getElementById("toast-body").innerText = message;
+                var toastEl = document.getElementById('liveToast');
+                var toast = new bootstrap.Toast(toastEl);
+                toast.show();
+            });
+        </script>
+    } 
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

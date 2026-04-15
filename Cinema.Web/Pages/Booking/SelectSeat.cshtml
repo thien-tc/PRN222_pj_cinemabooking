@@ -1,0 +1,255 @@
+@page "{showtimeId:int}"
+@model Cinema.Web.Pages.Booking.SelectSeatModel
+@{
+    ViewData["Title"] = "Chọn ghế";
+}
+
+<section class="page-hero py-4">
+    <div class="container">
+        <h2 class="page-title">CHỌN <span class="text-accent">GHẾ NGỒI</span></h2>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        @if (Model.Showtime != null)
+        {
+            <div class="showtime-info-bar mb-4 p-3 rounded">
+                <div class="row">
+                    <div class="col-md-3">
+                        <span class="label">Phim:</span>
+                        <strong>@Model.Showtime.MovieTitle</strong>
+                    </div>
+                    <div class="col-md-3">
+                        <span class="label">Phòng:</span>
+                        <strong>@Model.Showtime.RoomName</strong>
+                    </div>
+                    <div class="col-md-3">
+                        <span class="label">Suất chiếu:</span>
+                        <strong>@Model.Showtime.StartTimeDisplay</strong>
+                    </div>
+                    <div class="col-md-3">
+                        <span class="label">Giá cơ bản:</span>
+                        <strong class="text-accent">@Model.Showtime.PriceDisplay</strong>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <!-- Screen -->
+        <div class="cinema-screen-wrap mb-4">
+            <div class="cinema-screen">MÀN HÌNH</div>
+        </div>
+
+        <!-- Seat Legend -->
+        <div class="seat-legend d-flex gap-4 justify-content-center mb-4">
+            <div class="legend-item">
+                <div class="seat-demo seat-standard"></div>
+                <span>Thường</span>
+            </div>
+            <div class="legend-item">
+                <div class="seat-demo seat-vip"></div>
+                <span>VIP</span>
+            </div>
+            <div class="legend-item">
+                <div class="seat-demo seat-couple"></div>
+                <span>Đôi</span>
+            </div>
+            <div class="legend-item">
+                <div class="seat-demo seat-selected"></div>
+                <span>Đã chọn</span>
+            </div>
+            <div class="legend-item">
+                <div class="seat-demo seat-unavailable"></div>
+                <span>Không khả dụng</span>
+            </div>
+        </div>
+
+        <!-- Seat Map -->
+        <form method="post" id="seatForm">
+            <input type="hidden" name="ShowtimeId" value="@Model.ShowtimeId" />
+            <div class="seat-map mx-auto">
+                @{
+                    var seatsByRow = Model.Seats.GroupBy(s => s.SeatRow).OrderBy(g => g.Key);
+                }
+                @foreach (var row in seatsByRow)
+                {
+                    <div class="seat-row">
+                        @{
+                            int rowMaxSeatNumber = row.Any() ? (row.Max(s => s.SeatNumber) ?? 0) : 0;
+                        }
+                        <span class="row-label">@row.Key</span>
+                        @for (int i = 1; i <= rowMaxSeatNumber; i++)
+                        {
+                            var seat = row.FirstOrDefault(s => s.SeatNumber == i);
+                            if (seat != null)
+                            {
+                                var seatClass = seat.SeatType switch
+                                {
+                                    1 => "seat-vip",
+                                    2 => "seat-couple",
+                                    _ => "seat-standard"
+                                };
+                                <div class="seat @seatClass @(seat.IsAvailable ? "" : "seat-unavailable")"
+                                     data-seat-id="@seat.SeatId"
+                                     data-seat-label="@seat.SeatLabel"
+                                     data-seat-price="@seat.Price"
+                                     title="@seat.SeatLabel - @seat.SeatTypeDisplay">
+                                    <span class="seat-num">@seat.SeatNumber</span>
+                                    @if (seat.IsAvailable)
+                                    {
+                                        <input type="checkbox" name="SelectedSeatIds" value="@seat.SeatId"
+                                               class="seat-checkbox d-none" />
+                                    }
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="seat seat-standard seat-unavailable" title="@row.Key@i - Không khả dụng">
+                                    <span class="seat-num">@i</span>
+                                </div>
+                            }
+                        }
+                    </div>
+                }
+            </div>
+
+            <!-- Selected Summary -->
+            <div class="selected-summary mt-4 p-3 rounded">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <span class="text-muted">Ghế đã chọn: </span>
+                        <span id="selectedSeatsDisplay" class="fw-bold text-accent">Chưa chọn</span>
+                    </div>
+                    <div>
+                        <span class="text-muted">Tổng tiền: </span>
+                        <span id="totalPriceDisplay" class="fw-bold text-accent">0 đ</span>
+                    </div>
+                    <button type="submit" class="btn btn-hero" id="confirmBtn" disabled>
+                        <i class="fas fa-check me-2"></i> XÁC NHẬN ĐẶT VÉ
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</section>
+
+@Html.AntiForgeryToken()
+
+@section Scripts {
+    <script src="~/microsoft-signalr/signalr.min.js"></script>
+    <script>
+        
+        let selectedSeats = [];
+        const showtimeId = @Model.ShowtimeId;
+
+        // Kết nối signalR
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/seatHub")
+            .withAutomaticReconnect()
+            .configureLogging(signalR.LogLevel.Information) // BẬT LOG BÊN TRONG SIGNALR
+            .build();
+
+        connection.start().then(() => {
+            console.log("✅ [SignalR] Connected successfully!");
+            connection.invoke("JoinShowtimeGroup", showtimeId)
+                .then(() => console.log(`✅ [SignalR] Joined showtime group: ${showtimeId}`))
+                .catch(err => console.error("❌ [SignalR] Join Group Error:", err));
+        }).catch(err => console.error("❌ [SignalR] Connection Error:", err));
+
+        // lắng nghe realtime
+        connection.on("SeatHeld", (seatId, userName) => {
+            console.log(`📩 [SignalR] Received SeatHeld => seatId: ${seatId}, userName: ${userName}`);
+            const seatEl = document.querySelector(`.seat[data-seat-id="${seatId}"]`);
+            if (seatEl && !seatEl.classList.contains('seat-selected')) {
+                seatEl.classList.add('seat-unavailable');
+                seatEl.title = `Đang được ${userName} giữ chỗ`;
+            } else {
+                console.warn(`⚠️ [SignalR] Seat element not found or already selected => seatId: ${seatId}`);
+            }
+        });
+
+        connection.on("SeatReleased", (seatId) => {
+            console.log(`📩 [SignalR] Received SeatReleased => seatId: ${seatId}`);
+            const seatEl = document.querySelector(`.seat[data-seat-id="${seatId}"]`);
+            if (seatEl) {
+                seatEl.classList.remove('seat-unavailable');
+                seatEl.title = "";
+            } else {
+                console.warn(`⚠️ [SignalR] Seat element not found => seatId: ${seatId}`);
+            }
+        });
+
+         document.addEventListener('click',async function (e) {
+             const seat = e.target.closest('.seat');
+             if (!seat) return;
+
+             if (seat.classList.contains('seat-unavailable') && !seat.classList.contains('seat-selected')) {
+                return;
+             }
+
+            const seatId = seat.dataset.seatId;
+            const seatLabel = seat.dataset.seatLabel;
+            const seatPrice = parseFloat(seat.dataset.seatPrice);
+            const checkbox = seat.querySelector('.seat-checkbox');
+            const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+
+            if (seat.classList.contains('seat-selected')) {
+                seat.classList.remove('seat-selected');
+
+                if (checkbox) checkbox.checked = false;
+                selectedSeats = selectedSeats.filter(s => s.id !== seatId);
+
+                await fetch(`?handler=ReleaseSeat`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'RequestVerificationToken': token },
+                    body: JSON.stringify({ seatId, showtimeId })
+                });
+            } else {
+
+                const resp = await fetch(`?handler=HoldSeat`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'RequestVerificationToken': token },
+                    body: JSON.stringify({ seatId, showtimeId })
+                });
+                const result = await resp.json();
+
+                if(result.success){
+                    seat.classList.add('seat-selected');
+                    seat.classList.remove('seat-unavailable');
+                    if (checkbox) checkbox.checked = true;
+
+                    selectedSeats.push({ id: seatId, label: seatLabel, price: seatPrice });
+                }else{
+                    // alert(result.message);
+                    seat.classList.add(`seat-unavailable`);
+                }
+                
+            }
+
+            updateSummary();
+        });
+
+        function updateSummary() {
+            const confirmBtn = document.getElementById('confirmBtn');
+            const seatsDisplay = document.getElementById('selectedSeatsDisplay');
+            const priceDisplay = document.getElementById('totalPriceDisplay');
+
+            if (selectedSeats.length === 0) {
+                seatsDisplay.textContent = 'Chưa chọn';
+                priceDisplay.textContent = '0 đ';
+                confirmBtn.disabled = true;
+            } else {
+                seatsDisplay.textContent = selectedSeats.map(s => s.label).join(', ');
+                const total = selectedSeats.reduce((sum, s) => sum + s.price, 0);
+                priceDisplay.textContent = total.toLocaleString('vi-VN') + ' đ';
+                confirmBtn.disabled = false;
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            connection.invoke("LeaveShowtimeGroup", showtimeId);
+        });
+    </script>
+}

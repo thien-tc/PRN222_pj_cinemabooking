@@ -1,0 +1,18 @@
+﻿@page
+@model Cinema.Web.Pages.ErrorModel
+@{
+    ViewData["Title"] = "Lỗi";
+}
+
+<div class="container py-5 text-center">
+    <div class="py-5">
+        <div class="display-1 text-accent fw-black mb-3">@(Model.StatusCode ?? 500)</div>
+        <h2 class="mb-3">Đã xảy ra lỗi</h2>
+        <p class="text-muted mb-4">
+            @(Model.StatusCode == 404 ? "Trang bạn tìm kiếm không tồn tại." : "Xin lỗi, đã có lỗi xảy ra. Vui lòng thử lại sau.")
+        </p>
+        <a asp-page="/Index" class="btn btn-hero">
+            <i class="fas fa-home me-2"></i> VỀ TRANG CHỦ
+        </a>
+    </div>
+</div>

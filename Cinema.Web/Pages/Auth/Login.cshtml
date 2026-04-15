@@ -1,0 +1,375 @@
+@page
+@model Cinema.Web.Pages.Auth.LoginModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Đăng Nhập";
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Nhập - CineVerse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/cinema.css" asp-append-version="true" />
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0b0b0b 60%, #1a0a0a);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .auth-nav {
+            background: rgba(11,11,11,0.97);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 14px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .auth-brand {
+            font-weight: 900;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+            .auth-brand span {
+                color: #e50914;
+            }
+
+        .auth-nav-links a {
+            color: #b3b3b3;
+            font-size: 0.85rem;
+            text-decoration: none;
+            margin-left: 24px;
+            transition: color 0.2s;
+        }
+
+            .auth-nav-links a:hover {
+                color: #fff;
+            }
+
+        .auth-body {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .auth-card {
+            background: #111;
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 44px 40px;
+            width: 100%;
+            max-width: 440px;
+        }
+
+            .auth-card .auth-icon {
+                font-size: 2.6rem;
+                display: block;
+                text-align: center;
+                margin-bottom: 8px;
+            }
+
+            .auth-card h2 {
+                font-size: 1.35rem;
+                font-weight: 900;
+                letter-spacing: 1px;
+                text-align: center;
+                margin-bottom: 6px;
+            }
+
+            .auth-card .auth-subtitle {
+                color: #b3b3b3;
+                font-size: 0.8rem;
+                text-align: center;
+                margin-bottom: 28px;
+            }
+
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+            .auth-divider hr {
+                flex: 1;
+                border-color: rgba(255,255,255,0.08);
+                margin: 0;
+            }
+
+            .auth-divider span {
+                color: #b3b3b3;
+                font-size: 0.75rem;
+                white-space: nowrap;
+            }
+
+        .auth-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #b3b3b3;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .auth-input {
+            width: 100%;
+            background: #1a1a1a;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 12px 16px;
+            color: #fff;
+            font-size: 0.88rem;
+            font-family: 'Montserrat', sans-serif;
+            transition: border-color 0.2s;
+            outline: none;
+        }
+
+            .auth-input:focus {
+                border-color: #e50914;
+            }
+
+            .auth-input::placeholder {
+                color: rgba(255,255,255,0.25);
+            }
+
+        .pass-wrapper {
+            position: relative;
+        }
+
+            .pass-wrapper .auth-input {
+                padding-right: 44px;
+            }
+
+        .pass-toggle {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #b3b3b3;
+            background: none;
+            border: none;
+            font-size: 1rem;
+        }
+
+            .pass-toggle:hover {
+                color: #fff;
+            }
+
+        .forgot-link {
+            color: #e50914;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-decoration: none;
+            float: right;
+        }
+
+            .forgot-link:hover {
+                color: #c40812;
+            }
+
+        .btn-auth-primary {
+            width: 100%;
+            background: #e50914;
+            color: #fff;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            transition: background 0.2s;
+        }
+
+            .btn-auth-primary:hover {
+                background: #c40812;
+            }
+
+        .btn-social {
+            width: 100%;
+            background: #1a1a2e;
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 11px;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            transition: background 0.2s;
+            text-align: center;
+        }
+
+            .btn-social:hover {
+                background: #252540;
+            }
+
+        .auth-footer-text {
+            text-align: center;
+            color: #b3b3b3;
+            font-size: 0.8rem;
+            margin: 0;
+        }
+
+            .auth-footer-text a {
+                color: #e50914;
+                font-weight: 700;
+                text-decoration: none;
+            }
+
+        .auth-terms {
+            text-align: center;
+            color: rgba(179,179,179,0.5);
+            font-size: 0.68rem;
+            margin-top: 20px;
+        }
+
+            .auth-terms a {
+                color: #e50914;
+                text-decoration: none;
+            }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .field-validation-error {
+            color: #e50914;
+            font-size: 0.75rem;
+            margin-top: 4px;
+            display: block;
+        }
+
+        .validation-summary-errors ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px;
+        }
+
+        .validation-summary-errors li {
+            color: #e50914;
+            font-size: 0.8rem;
+            background: rgba(229,9,20,0.08);
+            border: 1px solid rgba(229,9,20,0.2);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-page">
+
+        <!-- NAV -->
+        <nav class="auth-nav">
+            <a href="/" class="auth-brand">CINE<span>VERSE</span></a>
+            <div class="auth-nav-links">
+                <a asp-page="/Index">Trang chủ</a>
+                <a asp-page="/Movies/Index">Phim</a>
+                <a href="#">Khuyến mãi</a>
+            </div>
+        </nav>
+
+        <!-- BODY -->
+        <div class="auth-body">
+            <div style="width:100%;max-width:440px">
+
+                <div class="auth-card">
+                    <!-- Header -->
+                    <span class="auth-icon"><i class="fas fa-film" style="color:#e50914"></i></span>
+                    <h2>CHÀO MỪNG TRỞ LẠI</h2>
+                    <p class="auth-subtitle">Đăng nhập để tiếp tục trải nghiệm điện ảnh</p>
+
+                    <!-- Validation Summary -->
+                    <div asp-validation-summary="ModelOnly" class="validation-summary-errors"></div>
+
+                    <!-- Google Button -->
+                    
+                        <button type="submit" class="btn-social mb-3">
+                        <a asp-page-handler="LoginGoogle" asp-route-returnUrl="@Model.ReturnUrl" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">
+                            <i class="fab fa-google me-2" style="color:#4285F4"></i> Đăng nhập với Google
+                        </a>
+                        </button>
+                    
+
+                    <!-- Divider -->
+                    <div class="auth-divider">
+                        <hr /><span>hoặc đăng nhập bằng email</span><hr />
+                    </div>
+
+                    <!-- Form -->
+                    <form method="post">
+                        <div class="form-group">
+                            <label class="auth-label" for="Email">Email</label>
+                            <input asp-for="Email" id="Email" class="auth-input" placeholder="example@email.com" autocomplete="email" />
+                            <span asp-validation-for="Email" class="field-validation-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="auth-label" for="Password">Mật khẩu</label>
+                            <div class="pass-wrapper">
+                                <input asp-for="Password" id="Password" type="password" class="auth-input" placeholder="••••••••" autocomplete="current-password" />
+                                <button type="button" class="pass-toggle" onclick="togglePassword('Password', this)" title="Hiện/ẩn mật khẩu">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <span asp-validation-for="Password" class="field-validation-error"></span>
+                        </div>
+
+                        <div class="mb-4 mt-1">
+                            <a href="#" class="forgot-link">Quên mật khẩu?</a>
+                            <div class="clearfix"></div>
+                        </div>
+
+                        <button type="submit" class="btn-auth-primary mb-3">
+                            <i class="fas fa-sign-in-alt me-2"></i> ĐĂNG NHẬP
+                        </button>
+                    </form>
+
+                    <p class="auth-footer-text">
+                        Chưa có tài khoản? <a asp-page="/Auth/Register">Đăng ký ngay</a>
+                    </p>
+                </div>
+
+                <p class="auth-terms">
+                    Bằng cách đăng nhập, bạn đồng ý với
+                    <a href="#">Điều khoản dịch vụ</a> và
+                    <a href="#">Chính sách bảo mật</a> của CineVerse.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+    <script>
+        function togglePassword(inputId, btn) {
+            const input = document.getElementById(inputId);
+            const icon = btn.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
+            }
+        }
+    </script>
+</body>
+</html>
